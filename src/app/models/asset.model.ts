@@ -1,5 +1,5 @@
 class Asset {
-    id!: number;
+    Id!: number;
     name!: string;
     type!: 'PUMP' | 'CONVEYOR' | 'MOTOR';
     status!: 'RUNNING' | 'STOPPED' | 'ALARM'; 

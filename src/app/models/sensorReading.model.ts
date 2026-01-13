@@ -1,7 +1,7 @@
 class sensorReading {
     id!: number;
     assetId!: number;
-    temperature!: number;
+    temprature!: number;
     pressure!: number
     timestamp!: string;
 }

@@ -1,5 +1,5 @@
 import { Component, OnInit } from '@angular/core';
-import { ActivatedRoute } from '@angular/router';
+import { ActivatedRoute, RouterLink } from '@angular/router';
 import { AssetService } from '../../services/asset.service';
 import { SensorReadingService } from '../../services/sensor-reading.service';
 import { MatCardModule } from '@angular/material/card'; 
@@ -11,7 +11,7 @@ import { MatButtonModule } from '@angular/material/button';
 @Component({
   selector: 'app-asset-details',
   standalone: true,
-  imports: [CommonModule, MatCardModule,MatButtonModule],
+  imports: [CommonModule, MatCardModule,MatButtonModule,RouterLink],
   templateUrl: './asset-details.component.html',
   styleUrl: './asset-details.component.css'
 })
