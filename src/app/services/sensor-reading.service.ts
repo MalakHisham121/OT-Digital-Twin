@@ -7,7 +7,7 @@ import { Observable } from 'rxjs/internal/Observable';
   providedIn: 'root'
 })
 export class SensorReadingService {
-  private url = 'http://localhost:8080/api/sensor-readings';
+  private url = 'http://localhost:8080/api/reading';
 
   constructor(private http: HttpClient) { }
   

@@ -1,0 +1,38 @@
+<div>
+    <div class="container mt-5">
+        @if (asset){
+            <mat-card class="p-4">
+                <mat-card-header>
+                    <mat-card-title>
+                        {{asset.name}} Details
+                    </mat-card-title>
+                    <mat-card-subtitle>
+                        Type: {{asset.type}}
+                    </mat-card-subtitle>
+                </mat-card-header>
+                <mat-card-content>
+                    
+                    <div class="container mt-5 badge rounded-pill" [ngClass]="{
+            'bg-success': asset.status ==='RUNNING',
+            'bg-danger' : asset.status ==='ALARM',
+            'bg-secondary' : asset.status ==='STOPPED' }">
+            {{asset.status}}
+    
+                    </div>
+                    <div class="mt-4">
+                        <h4>Asset Information</h4>
+                        @if (latest){
+                            <p>Temperature: {{latest.temperature | number:'1.1'}}</p>
+                            <p>Pressure: {{latest.pressure}}</p>
+                            <p>Timestamp: {{latest.timestamp | date:'medium'}}</p>
+                        }
+
+
+                    </div>
+                </mat-card-content>
+
+            </mat-card>
+        }
+
+    </div>
+</div>

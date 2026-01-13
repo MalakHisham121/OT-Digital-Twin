@@ -7,7 +7,7 @@ import { CommonModule } from '@angular/common';
 
 @Component({
   selector: 'app-asset-list',
-  imports: [MatTableModule, MatButtonModule],
+  imports: [CommonModule,MatTableModule, MatButtonModule],
   templateUrl: './asset-list.component.html',
   styleUrl: './asset-list.component.css'
 })
