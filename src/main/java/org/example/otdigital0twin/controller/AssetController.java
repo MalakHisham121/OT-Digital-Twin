@@ -11,6 +11,7 @@ import java.util.Optional;
 
 @RestController
 @RequestMapping("/api/assets")
+@CrossOrigin(origins = "http://localhost:4200")
 public class AssetController {
     private final AssetService assetService;
 
@@ -30,7 +31,8 @@ public class AssetController {
     }
 
     @GetMapping("/{Assetid}")
-    public ResponseEntity<Optional<AssetDto>> getAssetByAssetid(@PathVariable long Assetid){
+    public ResponseEntity<Optional<AssetDto>> getAssetByAssetid(@PathVariable("Assetid") long Assetid){
+
     return new ResponseEntity<>(assetService.getByID(Assetid),HttpStatus.OK);
 
     }
